@@ -1,6 +1,5 @@
-# Azure-Landing-Zone
+# Azure Landing Zone
 
-# Azure Landing Zone for the Cloud Resume Challenge
 
 ## Project Goal
 
